@@ -1,0 +1,50 @@
+# ==============================
+# Python & Environment Artifacts
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+.venv/
+pip-log.txt
+
+# ==============================
+# Jupyter & Kaggle Artifacts
+# ==============================
+.ipynb_checkpoints/
+kaggle_working/
+
+# ==============================
+# Computer Vision / YOLO Exclusions
+# ==============================
+# Ignore all downloaded datasets to prevent GitHub rejection
+yolo_dataset/
+datasets/
+images/
+labels/
+
+# Ignore heavy output logs and prediction runs
+runs/
+wandb/
+
+# Ignore massive model weight files (Host these in GitHub Releases instead)
+*.pt
+*.onnx
+*.engine
+
+# Ignore video and image test outputs
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+!demo_output.mp4  # Allows a single small demo video to show on your README
+
+# ==============================
+# OS Generated Files
+# ==============================
+.DS_Store
+Thumbs.db
