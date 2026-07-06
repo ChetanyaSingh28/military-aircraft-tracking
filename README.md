@@ -31,5 +31,4 @@ The project is divided into an accessible, two-part modular architecture:
 ```text
 ├── 01_initial_model_training.ipynb   # Phase 1: Data ingestion, split freezing, and initial 12-hour YOLO training block
 ├── 02_resume_and_inference.ipynb     # Phase 2: State recovery, final epochs, ByteTrack implementation, and evaluation
-├── frozen_split.json                 # The deterministic map preventing validation data leakage
 └── README.md
