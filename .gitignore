@@ -41,7 +41,7 @@ wandb/
 *.jpg
 *.jpeg
 *.png
-!demo_output.mp4  # Allows a single small demo video to show on your README
+!demo.mp4  # Allows a single small demo video to show on your README
 
 # ==============================
 # OS Generated Files
