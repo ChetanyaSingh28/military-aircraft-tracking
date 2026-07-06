@@ -16,7 +16,7 @@ This project utilizes a custom-trained **YOLO Medium** architecture paired with 
 
 ## 🚀 Engineering Highlights & Challenges Solved
 * **Deterministic Dataset Splitting (Zero Data Leakage):** Engineered a persistent JSON-based splitting mechanism to freeze the 80/20 train/val split. This prevented data leakage during multi-session training runs when the core dataset was dynamically updated.
-* **Resilient Cloud MLOps:** Built a persistent pipeline on Kaggle (Tesla T4 GPUs) that automatically saves the optimizer state (`last.pt`). This allowed training to seamlessly bypass 12-hour session timeouts without suffering from catastrophic forgetting or learning rate shocks.
+* **Resilient Cloud MLOps:** Built a persistent pipeline on Kaggle (Tesla T4 GPUs) that automatically saves the optimizer state [`last.pt`](https://github.com/ChetanyaSingh28/military-aircraft-tracking/releases/download/lastpt/last.pt). This allowed training to seamlessly bypass 12-hour session timeouts without suffering from catastrophic forgetting or learning rate shocks.
 * **High-Speed Multi-Object Tracking:** Integrated ByteTrack with custom Intersection over Union (IoU) thresholds to maintain unique tracking IDs for multiple jets crossing paths, preventing ID switching.
 
 ## 📊 Performance Metrics
